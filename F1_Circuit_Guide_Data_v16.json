@@ -1,9 +1,352 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-10-v16.0",
-  "updatedAt": "2026-12-10",
-  "description": "Review catalog for all 24 scheduled 2027 circuits. FIA-referenced locations are separated from exact-artwork approvals. Only a marker with matching artwork fingerprint and layout approval appears. Future updated JSON can be merged into the widget without replacing existing customizations.",
+  "revision": "2026-12-11-v18.0",
+  "updatedAt": "2026-12-11",
+  "description": "Historical 2025 and revised 2026 race calendars plus the published 2027 calendar. GitHub-only verified start/finish markers: all unverified historical records remain pending; no historic marker is automatically approved. This file updates the original v16 GitHub database path used by Scriptable.",
   "seasons": {
+    "2025": {
+      "source": "https://www.formula1.com/en/racing/2025",
+      "historical": true,
+      "note": "Archived dates for offline browsing; Jolpica live API takes precedence, including revised dates and cancellations.",
+      "races": [
+        {
+          "round": 1,
+          "calendarStart": "2025-03-14",
+          "calendarEnd": "2025-03-16",
+          "raceName": "Australia Grand Prix",
+          "circuitId": "albert_park"
+        },
+        {
+          "round": 2,
+          "calendarStart": "2025-03-21",
+          "calendarEnd": "2025-03-23",
+          "raceName": "China Grand Prix",
+          "circuitId": "shanghai"
+        },
+        {
+          "round": 3,
+          "calendarStart": "2025-04-04",
+          "calendarEnd": "2025-04-06",
+          "raceName": "Japan Grand Prix",
+          "circuitId": "suzuka"
+        },
+        {
+          "round": 4,
+          "calendarStart": "2025-04-11",
+          "calendarEnd": "2025-04-13",
+          "raceName": "Bahrain Grand Prix",
+          "circuitId": "bahrain"
+        },
+        {
+          "round": 5,
+          "calendarStart": "2025-04-18",
+          "calendarEnd": "2025-04-20",
+          "raceName": "Saudi Arabia Grand Prix",
+          "circuitId": "jeddah"
+        },
+        {
+          "round": 6,
+          "calendarStart": "2025-05-02",
+          "calendarEnd": "2025-05-04",
+          "raceName": "Miami Grand Prix",
+          "circuitId": "miami"
+        },
+        {
+          "round": 7,
+          "calendarStart": "2025-05-16",
+          "calendarEnd": "2025-05-18",
+          "raceName": "Emilia Romagna Grand Prix",
+          "circuitId": "imola"
+        },
+        {
+          "round": 8,
+          "calendarStart": "2025-05-23",
+          "calendarEnd": "2025-05-25",
+          "raceName": "Monaco Grand Prix",
+          "circuitId": "monaco"
+        },
+        {
+          "round": 9,
+          "calendarStart": "2025-05-30",
+          "calendarEnd": "2025-06-01",
+          "raceName": "Spain Grand Prix",
+          "circuitId": "catalunya"
+        },
+        {
+          "round": 10,
+          "calendarStart": "2025-06-13",
+          "calendarEnd": "2025-06-15",
+          "raceName": "Canada Grand Prix",
+          "circuitId": "villeneuve"
+        },
+        {
+          "round": 11,
+          "calendarStart": "2025-06-27",
+          "calendarEnd": "2025-06-29",
+          "raceName": "Austria Grand Prix",
+          "circuitId": "red_bull_ring"
+        },
+        {
+          "round": 12,
+          "calendarStart": "2025-07-04",
+          "calendarEnd": "2025-07-06",
+          "raceName": "Great Britain Grand Prix",
+          "circuitId": "silverstone"
+        },
+        {
+          "round": 13,
+          "calendarStart": "2025-07-25",
+          "calendarEnd": "2025-07-27",
+          "raceName": "Belgium Grand Prix",
+          "circuitId": "spa"
+        },
+        {
+          "round": 14,
+          "calendarStart": "2025-08-01",
+          "calendarEnd": "2025-08-03",
+          "raceName": "Hungary Grand Prix",
+          "circuitId": "hungaroring"
+        },
+        {
+          "round": 15,
+          "calendarStart": "2025-08-29",
+          "calendarEnd": "2025-08-31",
+          "raceName": "Netherlands Grand Prix",
+          "circuitId": "zandvoort"
+        },
+        {
+          "round": 16,
+          "calendarStart": "2025-09-05",
+          "calendarEnd": "2025-09-07",
+          "raceName": "Italy Grand Prix",
+          "circuitId": "monza"
+        },
+        {
+          "round": 17,
+          "calendarStart": "2025-09-19",
+          "calendarEnd": "2025-09-21",
+          "raceName": "Azerbaijan Grand Prix",
+          "circuitId": "baku"
+        },
+        {
+          "round": 18,
+          "calendarStart": "2025-10-03",
+          "calendarEnd": "2025-10-05",
+          "raceName": "Singapore Grand Prix",
+          "circuitId": "marina_bay"
+        },
+        {
+          "round": 19,
+          "calendarStart": "2025-10-17",
+          "calendarEnd": "2025-10-19",
+          "raceName": "United States Grand Prix",
+          "circuitId": "americas"
+        },
+        {
+          "round": 20,
+          "calendarStart": "2025-10-24",
+          "calendarEnd": "2025-10-26",
+          "raceName": "Mexico Grand Prix",
+          "circuitId": "rodriguez"
+        },
+        {
+          "round": 21,
+          "calendarStart": "2025-11-07",
+          "calendarEnd": "2025-11-09",
+          "raceName": "Brazil Grand Prix",
+          "circuitId": "interlagos"
+        },
+        {
+          "round": 22,
+          "calendarStart": "2025-11-20",
+          "calendarEnd": "2025-11-22",
+          "raceName": "Las Vegas Grand Prix",
+          "circuitId": "las_vegas"
+        },
+        {
+          "round": 23,
+          "calendarStart": "2025-11-28",
+          "calendarEnd": "2025-11-30",
+          "raceName": "Qatar Grand Prix",
+          "circuitId": "losail"
+        },
+        {
+          "round": 24,
+          "calendarStart": "2025-12-05",
+          "calendarEnd": "2025-12-07",
+          "raceName": "Abu Dhabi Grand Prix",
+          "circuitId": "yas_marina"
+        }
+      ]
+    },
+    "2026": {
+      "source": "https://www.formula1.com/en/racing/2026",
+      "historical": true,
+      "note": "Archived dates for offline browsing; Jolpica live API takes precedence, including revised dates and cancellations.",
+      "races": [
+        {
+          "round": 1,
+          "calendarStart": "2026-03-06",
+          "calendarEnd": "2026-03-08",
+          "raceName": "Australia Grand Prix",
+          "circuitId": "albert_park"
+        },
+        {
+          "round": 2,
+          "calendarStart": "2026-03-13",
+          "calendarEnd": "2026-03-15",
+          "raceName": "China Grand Prix",
+          "circuitId": "shanghai"
+        },
+        {
+          "round": 3,
+          "calendarStart": "2026-03-27",
+          "calendarEnd": "2026-03-29",
+          "raceName": "Japan Grand Prix",
+          "circuitId": "suzuka"
+        },
+        {
+          "round": 4,
+          "calendarStart": "2026-05-01",
+          "calendarEnd": "2026-05-03",
+          "raceName": "Miami Grand Prix",
+          "circuitId": "miami"
+        },
+        {
+          "round": 5,
+          "calendarStart": "2026-05-22",
+          "calendarEnd": "2026-05-24",
+          "raceName": "Canada Grand Prix",
+          "circuitId": "villeneuve"
+        },
+        {
+          "round": 6,
+          "calendarStart": "2026-06-05",
+          "calendarEnd": "2026-06-07",
+          "raceName": "Monaco Grand Prix",
+          "circuitId": "monaco"
+        },
+        {
+          "round": 7,
+          "calendarStart": "2026-06-12",
+          "calendarEnd": "2026-06-14",
+          "raceName": "Barcelona-Catalunya Grand Prix",
+          "circuitId": "catalunya"
+        },
+        {
+          "round": 8,
+          "calendarStart": "2026-06-26",
+          "calendarEnd": "2026-06-28",
+          "raceName": "Austria Grand Prix",
+          "circuitId": "red_bull_ring"
+        },
+        {
+          "round": 9,
+          "calendarStart": "2026-07-03",
+          "calendarEnd": "2026-07-05",
+          "raceName": "Great Britain Grand Prix",
+          "circuitId": "silverstone"
+        },
+        {
+          "round": 10,
+          "calendarStart": "2026-07-17",
+          "calendarEnd": "2026-07-19",
+          "raceName": "Belgium Grand Prix",
+          "circuitId": "spa"
+        },
+        {
+          "round": 11,
+          "calendarStart": "2026-07-24",
+          "calendarEnd": "2026-07-26",
+          "raceName": "Hungary Grand Prix",
+          "circuitId": "hungaroring"
+        },
+        {
+          "round": 12,
+          "calendarStart": "2026-08-21",
+          "calendarEnd": "2026-08-23",
+          "raceName": "Netherlands Grand Prix",
+          "circuitId": "zandvoort"
+        },
+        {
+          "round": 13,
+          "calendarStart": "2026-09-04",
+          "calendarEnd": "2026-09-06",
+          "raceName": "Italy Grand Prix",
+          "circuitId": "monza"
+        },
+        {
+          "round": 14,
+          "calendarStart": "2026-09-11",
+          "calendarEnd": "2026-09-13",
+          "raceName": "Spain Grand Prix",
+          "circuitId": "madring"
+        },
+        {
+          "round": 15,
+          "calendarStart": "2026-09-24",
+          "calendarEnd": "2026-09-26",
+          "raceName": "Azerbaijan Grand Prix",
+          "circuitId": "baku"
+        },
+        {
+          "round": 16,
+          "calendarStart": "2026-10-02",
+          "calendarEnd": "2026-10-04",
+          "raceName": "Bahrain Grand Prix in Malaysia",
+          "circuitId": "sepang"
+        },
+        {
+          "round": 17,
+          "calendarStart": "2026-10-09",
+          "calendarEnd": "2026-10-11",
+          "raceName": "Singapore Grand Prix",
+          "circuitId": "marina_bay"
+        },
+        {
+          "round": 18,
+          "calendarStart": "2026-10-23",
+          "calendarEnd": "2026-10-25",
+          "raceName": "United States Grand Prix",
+          "circuitId": "americas"
+        },
+        {
+          "round": 19,
+          "calendarStart": "2026-10-30",
+          "calendarEnd": "2026-11-01",
+          "raceName": "Mexico Grand Prix",
+          "circuitId": "rodriguez"
+        },
+        {
+          "round": 20,
+          "calendarStart": "2026-11-06",
+          "calendarEnd": "2026-11-08",
+          "raceName": "Brazil Grand Prix",
+          "circuitId": "interlagos"
+        },
+        {
+          "round": 21,
+          "calendarStart": "2026-11-19",
+          "calendarEnd": "2026-11-21",
+          "raceName": "Las Vegas Grand Prix",
+          "circuitId": "las_vegas"
+        },
+        {
+          "round": 22,
+          "calendarStart": "2026-11-27",
+          "calendarEnd": "2026-11-29",
+          "raceName": "Qatar Grand Prix",
+          "circuitId": "losail"
+        },
+        {
+          "round": 23,
+          "calendarStart": "2026-12-04",
+          "calendarEnd": "2026-12-06",
+          "raceName": "Abu Dhabi Grand Prix",
+          "circuitId": "yas_marina"
+        }
+      ]
+    },
     "2027": {
       "source": "https://www.formula1.com/en/racing/2027",
       "races": [
@@ -202,6 +545,20 @@
           "catalogRevision": 20261210,
           "referenceChecked": true,
           "sourceType": "FIA event map"
+        },
+        {
+          "id": "bahrain-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "bahrain"
         }
       ]
     },
@@ -228,6 +585,34 @@
           "catalogRevision": 20261210,
           "referenceChecked": true,
           "sourceType": "FIA event map"
+        },
+        {
+          "id": "losail-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "losail"
+        },
+        {
+          "id": "losail-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "losail"
         }
       ]
     },
@@ -254,6 +639,34 @@
           "catalogRevision": 20261210,
           "referenceChecked": true,
           "sourceType": "FIA event map"
+        },
+        {
+          "id": "yas_marina-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "yas_marina"
+        },
+        {
+          "id": "yas_marina-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "yas_marina"
         }
       ]
     },
@@ -272,6 +685,20 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "jeddah-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "jeddah"
         }
       ]
     },
@@ -290,6 +717,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "albert_park-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "albert_park"
+        },
+        {
+          "id": "albert_park-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "albert_park"
         }
       ]
     },
@@ -308,6 +763,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "suzuka-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "suzuka"
+        },
+        {
+          "id": "suzuka-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "suzuka"
         }
       ]
     },
@@ -326,6 +809,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "shanghai-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "shanghai"
+        },
+        {
+          "id": "shanghai-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "shanghai"
         }
       ]
     },
@@ -344,6 +855,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "miami-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "miami"
+        },
+        {
+          "id": "miami-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "miami"
         }
       ]
     },
@@ -362,6 +901,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "villeneuve-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "villeneuve"
+        },
+        {
+          "id": "villeneuve-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "villeneuve"
         }
       ]
     },
@@ -380,6 +947,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "monaco-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "monaco"
+        },
+        {
+          "id": "monaco-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "monaco"
         }
       ]
     },
@@ -417,6 +1012,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "silverstone-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "silverstone"
+        },
+        {
+          "id": "silverstone-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "silverstone"
         }
       ]
     },
@@ -435,6 +1058,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "red_bull_ring-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "red_bull_ring"
+        },
+        {
+          "id": "red_bull_ring-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "red_bull_ring"
         }
       ]
     },
@@ -453,6 +1104,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "spa-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "spa"
+        },
+        {
+          "id": "spa-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "spa"
         }
       ]
     },
@@ -471,6 +1150,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "hungaroring-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "hungaroring"
+        },
+        {
+          "id": "hungaroring-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "hungaroring"
         }
       ]
     },
@@ -489,6 +1196,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "monza-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "monza"
+        },
+        {
+          "id": "monza-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "monza"
         }
       ]
     },
@@ -507,6 +1242,20 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "madring-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "geo": "es-2026"
         }
       ]
     },
@@ -525,6 +1274,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "baku-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "baku"
+        },
+        {
+          "id": "baku-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "baku"
         }
       ]
     },
@@ -562,6 +1339,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "marina_bay-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "marina_bay"
+        },
+        {
+          "id": "marina_bay-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "marina_bay"
         }
       ]
     },
@@ -580,6 +1385,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "americas-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "americas"
+        },
+        {
+          "id": "americas-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "americas"
         }
       ]
     },
@@ -598,6 +1431,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "rodriguez-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "rodriguez"
+        },
+        {
+          "id": "rodriguez-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "rodriguez"
         }
       ]
     },
@@ -616,6 +1477,34 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "interlagos-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "interlagos"
+        },
+        {
+          "id": "interlagos-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "interlagos"
         }
       ]
     },
@@ -634,6 +1523,134 @@
           "referenceChecked": false,
           "sourceType": "FIA documents index (specific event map pending)",
           "source": "https://www.fia.com/documents/circuit-maps"
+        },
+        {
+          "id": "las_vegas-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "vegas"
+        },
+        {
+          "id": "las_vegas-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "vegas"
+        }
+      ]
+    },
+    "imola": {
+      "layouts": [
+        {
+          "id": "imola-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "imola"
+        }
+      ]
+    },
+    "catalunya": {
+      "layouts": [
+        {
+          "id": "catalunya-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "catalunya"
+        },
+        {
+          "id": "catalunya-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "catalunya"
+        }
+      ]
+    },
+    "zandvoort": {
+      "layouts": [
+        {
+          "id": "zandvoort-gp-layout-2025",
+          "fromSeason": 2025,
+          "throughSeason": 2025,
+          "source": "https://www.formula1.com/en/racing/2025",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "zandvoort"
+        },
+        {
+          "id": "zandvoort-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "zandvoort"
+        }
+      ]
+    },
+    "sepang": {
+      "layouts": [
+        {
+          "id": "sepang-gp-layout-2026",
+          "fromSeason": 2026,
+          "throughSeason": 2026,
+          "source": "https://www.formula1.com/en/racing/2026",
+          "catalogRevision": 20261211,
+          "referenceChecked": false,
+          "notes": "Historical circuit reference. Geometry equivalence across years and exact start/finish position not verified. Revised artwork must be approved via GitHub JSON.",
+          "verification": {
+            "status": "pending",
+            "reason": "No verified artwork-specific start/finish position for this historical year."
+          },
+          "map": "sepang"
         }
       ]
     }
