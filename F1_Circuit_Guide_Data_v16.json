@@ -1,0 +1,641 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026-12-10-v16.0",
+  "updatedAt": "2026-12-10",
+  "description": "Review catalog for all 24 scheduled 2027 circuits. FIA-referenced locations are separated from exact-artwork approvals. Only a marker with matching artwork fingerprint and layout approval appears. Future updated JSON can be merged into the widget without replacing existing customizations.",
+  "seasons": {
+    "2027": {
+      "source": "https://www.formula1.com/en/racing/2027",
+      "races": [
+        {
+          "round": 1,
+          "calendarStart": "2027-03-12",
+          "calendarEnd": "2027-03-14",
+          "raceName": "Bahrain Grand Prix",
+          "circuitId": "bahrain"
+        },
+        {
+          "round": 2,
+          "calendarStart": "2027-03-19",
+          "calendarEnd": "2027-03-21",
+          "raceName": "Saudi Arabia Grand Prix",
+          "circuitId": "jeddah"
+        },
+        {
+          "round": 3,
+          "calendarStart": "2027-04-02",
+          "calendarEnd": "2027-04-04",
+          "raceName": "Australia Grand Prix",
+          "circuitId": "albert_park"
+        },
+        {
+          "round": 4,
+          "calendarStart": "2027-04-09",
+          "calendarEnd": "2027-04-11",
+          "raceName": "Japan Grand Prix",
+          "circuitId": "suzuka"
+        },
+        {
+          "round": 5,
+          "calendarStart": "2027-04-16",
+          "calendarEnd": "2027-04-18",
+          "raceName": "China Grand Prix",
+          "circuitId": "shanghai"
+        },
+        {
+          "round": 6,
+          "calendarStart": "2027-04-30",
+          "calendarEnd": "2027-05-02",
+          "raceName": "Miami Grand Prix",
+          "circuitId": "miami"
+        },
+        {
+          "round": 7,
+          "calendarStart": "2027-05-21",
+          "calendarEnd": "2027-05-23",
+          "raceName": "Canada Grand Prix",
+          "circuitId": "villeneuve"
+        },
+        {
+          "round": 8,
+          "calendarStart": "2027-06-04",
+          "calendarEnd": "2027-06-06",
+          "raceName": "Monaco Grand Prix",
+          "circuitId": "monaco"
+        },
+        {
+          "round": 9,
+          "calendarStart": "2027-06-18",
+          "calendarEnd": "2027-06-20",
+          "raceName": "Portugal Grand Prix",
+          "circuitId": "portimao"
+        },
+        {
+          "round": 10,
+          "calendarStart": "2027-07-02",
+          "calendarEnd": "2027-07-04",
+          "raceName": "Great Britain Grand Prix",
+          "circuitId": "silverstone"
+        },
+        {
+          "round": 11,
+          "calendarStart": "2027-07-09",
+          "calendarEnd": "2027-07-11",
+          "raceName": "Austria Grand Prix",
+          "circuitId": "red_bull_ring"
+        },
+        {
+          "round": 12,
+          "calendarStart": "2027-07-23",
+          "calendarEnd": "2027-07-25",
+          "raceName": "Belgium Grand Prix",
+          "circuitId": "spa"
+        },
+        {
+          "round": 13,
+          "calendarStart": "2027-07-30",
+          "calendarEnd": "2027-08-01",
+          "raceName": "Hungary Grand Prix",
+          "circuitId": "hungaroring"
+        },
+        {
+          "round": 14,
+          "calendarStart": "2027-09-03",
+          "calendarEnd": "2027-09-05",
+          "raceName": "Italy Grand Prix",
+          "circuitId": "monza"
+        },
+        {
+          "round": 15,
+          "calendarStart": "2027-09-10",
+          "calendarEnd": "2027-09-12",
+          "raceName": "Spain Grand Prix",
+          "circuitId": "madring"
+        },
+        {
+          "round": 16,
+          "calendarStart": "2027-09-24",
+          "calendarEnd": "2027-09-26",
+          "raceName": "Azerbaijan Grand Prix",
+          "circuitId": "baku"
+        },
+        {
+          "round": 17,
+          "calendarStart": "2027-10-01",
+          "calendarEnd": "2027-10-03",
+          "raceName": "Turkiye Grand Prix",
+          "circuitId": "istanbul"
+        },
+        {
+          "round": 18,
+          "calendarStart": "2027-10-08",
+          "calendarEnd": "2027-10-10",
+          "raceName": "Singapore Grand Prix",
+          "circuitId": "marina_bay"
+        },
+        {
+          "round": 19,
+          "calendarStart": "2027-10-22",
+          "calendarEnd": "2027-10-24",
+          "raceName": "United States Grand Prix",
+          "circuitId": "americas"
+        },
+        {
+          "round": 20,
+          "calendarStart": "2027-10-29",
+          "calendarEnd": "2027-10-31",
+          "raceName": "Mexico Grand Prix",
+          "circuitId": "rodriguez"
+        },
+        {
+          "round": 21,
+          "calendarStart": "2027-11-05",
+          "calendarEnd": "2027-11-07",
+          "raceName": "Brazil Grand Prix",
+          "circuitId": "interlagos"
+        },
+        {
+          "round": 22,
+          "calendarStart": "2027-11-18",
+          "calendarEnd": "2027-11-20",
+          "raceName": "Las Vegas Grand Prix",
+          "circuitId": "las_vegas"
+        },
+        {
+          "round": 23,
+          "calendarStart": "2027-12-03",
+          "calendarEnd": "2027-12-05",
+          "raceName": "Qatar Grand Prix",
+          "circuitId": "losail"
+        },
+        {
+          "round": 24,
+          "calendarStart": "2027-12-10",
+          "calendarEnd": "2027-12-12",
+          "raceName": "Abu Dhabi Grand Prix",
+          "circuitId": "yas_marina"
+        }
+      ]
+    }
+  },
+  "circuits": {
+    "bahrain": {
+      "layouts": [
+        {
+          "id": "bahrain-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "bahrain",
+          "finish": {
+            "x": 0.065,
+            "y": 0.59,
+            "angle": 90
+          },
+          "source": "https://www.fia.com/system/files/decision-document/2025_sakhir_event_-_circuit_map_v4_-_bahrain_2025_0.pdf",
+          "notes": "Official map shows start/control line on the main straight between turns 15 and 1. Candidate adjusted against the widget screenshot, but exact image-coordinate approval is still pending.",
+          "verification": {
+            "status": "pending",
+            "referenceReview": "circuit segment identified",
+            "artworkReview": "not complete",
+            "reason": "The correct straight is identified in the official source, but matching the exact raster artwork and line location is required before display."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": true,
+          "sourceType": "FIA event map"
+        }
+      ]
+    },
+    "losail": {
+      "layouts": [
+        {
+          "id": "lusail-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "losail",
+          "finish": {
+            "x": 0.29,
+            "y": 0.74,
+            "angle": 63
+          },
+          "source": "https://www.fia.com/system/files/decision-document/2025_qatar_grand_prix_-_event_notes_-_circuit_map._pit_lane_drawing_emergency_exits_map_ers_battery_containment_area_red_zones_map.pdf",
+          "notes": "Official circuit map shows the long start/finish straight near Turn 1. Candidate coordinates require an exact-artwork review.",
+          "verification": {
+            "status": "pending",
+            "referenceReview": "circuit segment identified",
+            "artworkReview": "not complete",
+            "reason": "The correct straight is identified in the official source, but matching the exact raster artwork and line location is required before display."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": true,
+          "sourceType": "FIA event map"
+        }
+      ]
+    },
+    "yas_marina": {
+      "layouts": [
+        {
+          "id": "yas-marina-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "yas_marina",
+          "finish": {
+            "x": 0.38,
+            "y": 0.56,
+            "angle": 0
+          },
+          "source": "https://www.fia.com/system/files/decision-document/2025_yas_marina_event_-_circuit_map_-_yas_marina_2025.pdf",
+          "notes": "Official map shows start and control lines on the straight between Turns 16 and 1. Candidate coordinates require an exact-artwork review.",
+          "verification": {
+            "status": "pending",
+            "referenceReview": "circuit segment identified",
+            "artworkReview": "not complete",
+            "reason": "The correct straight is identified in the official source, but matching the exact raster artwork and line location is required before display."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": true,
+          "sourceType": "FIA event map"
+        }
+      ]
+    },
+    "jeddah": {
+      "layouts": [
+        {
+          "id": "jeddah-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "jeddah",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "albert_park": {
+      "layouts": [
+        {
+          "id": "albert_park-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "albert_park",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "suzuka": {
+      "layouts": [
+        {
+          "id": "suzuka-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "suzuka",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "shanghai": {
+      "layouts": [
+        {
+          "id": "shanghai-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "shanghai",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "miami": {
+      "layouts": [
+        {
+          "id": "miami-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "miami",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "villeneuve": {
+      "layouts": [
+        {
+          "id": "villeneuve-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "villeneuve",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "monaco": {
+      "layouts": [
+        {
+          "id": "monaco-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "monaco",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "portimao": {
+      "layouts": [
+        {
+          "id": "portimao-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps",
+          "geo": "pt-2008",
+          "notes": "GeoJSON outline fallback for this circuit. Start/finish marker remains unverified."
+        }
+      ]
+    },
+    "silverstone": {
+      "layouts": [
+        {
+          "id": "silverstone-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "silverstone",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "red_bull_ring": {
+      "layouts": [
+        {
+          "id": "red_bull_ring-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "red_bull_ring",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "spa": {
+      "layouts": [
+        {
+          "id": "spa-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "spa",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "hungaroring": {
+      "layouts": [
+        {
+          "id": "hungaroring-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "hungaroring",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "monza": {
+      "layouts": [
+        {
+          "id": "monza-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "monza",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "madring": {
+      "layouts": [
+        {
+          "id": "madring-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "madring",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "baku": {
+      "layouts": [
+        {
+          "id": "baku-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "baku",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "istanbul": {
+      "layouts": [
+        {
+          "id": "istanbul-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps",
+          "geo": "tr-2005",
+          "notes": "GeoJSON outline fallback for this circuit. Start/finish marker remains unverified."
+        }
+      ]
+    },
+    "marina_bay": {
+      "layouts": [
+        {
+          "id": "marina_bay-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "marina_bay",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "americas": {
+      "layouts": [
+        {
+          "id": "americas-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "americas",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "rodriguez": {
+      "layouts": [
+        {
+          "id": "rodriguez-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "rodriguez",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "interlagos": {
+      "layouts": [
+        {
+          "id": "interlagos-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "interlagos",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    },
+    "las_vegas": {
+      "layouts": [
+        {
+          "id": "las_vegas-gp-layout-2027",
+          "fromSeason": 2027,
+          "throughSeason": 2027,
+          "map": "vegas",
+          "verification": {
+            "status": "pending",
+            "reason": "Specific circuit map and pixel-accurate line position have not been verified."
+          },
+          "catalogRevision": 20261210,
+          "referenceChecked": false,
+          "sourceType": "FIA documents index (specific event map pending)",
+          "source": "https://www.fia.com/documents/circuit-maps"
+        }
+      ]
+    }
+  }
+}
