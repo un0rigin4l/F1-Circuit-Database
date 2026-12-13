@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-12-12-api-first-v19",
+  "revision": "2026-12-12-v21-versioned-artwork",
   "updatedAt": "2026-12-12",
-  "description": "API-first F1 circuit overrides. OpenF1/Jolpica supply current sessions, championship data and race fastest laps. GitHub retains verified marker layouts, layout eligibility windows, exception fallbacks and offline date-only calendars. Do not mark candidate positions verified without artwork fingerprint review.",
+  "description": "API-first circuit database. Start/finish graphics are embedded in individually reviewed PNG artwork records. No separate pixel-coordinate overlay can be approved. Reuse artwork only for the exact matching layout and configured season range. APIs control live calendars, lap records and weather.",
   "seasons": {
     "2025": {
       "source": "https://www.formula1.com/en/racing/2025",
@@ -529,22 +529,30 @@
           "fromSeason": 2027,
           "throughSeason": 2027,
           "map": "bahrain",
-          "finish": {
-            "x": 0.065,
-            "y": 0.59,
-            "angle": 90
-          },
           "source": "https://www.fia.com/system/files/decision-document/2025_sakhir_event_-_circuit_map_v4_-_bahrain_2025_0.pdf",
           "notes": "Official map shows start/control line on the main straight between turns 15 and 1. Candidate adjusted against the widget screenshot, but exact image-coordinate approval is still pending.",
           "verification": {
-            "status": "pending",
-            "referenceReview": "circuit segment identified",
-            "artworkReview": "not complete",
-            "reason": "The correct straight is identified in the official source, but matching the exact raster artwork and line location is required before display."
+            "status": "reviewed-artwork",
+            "referenceReview": "visual-match-to-FIA-control-line",
+            "layoutId": "bahrain-gp-layout-2027",
+            "notes": "Line is baked into reviewed artwork. Do not use separate x/y marker overlays."
           },
-          "catalogRevision": 20261210,
+          "catalogRevision": 20261221,
           "referenceChecked": true,
-          "sourceType": "FIA event map"
+          "sourceType": "FIA event map",
+          "artwork": {
+            "type": "png",
+            "path": "assets/bahrain-gp-layout-2027-v1.png",
+            "status": "reviewed",
+            "layoutId": "bahrain-gp-layout-2027",
+            "containsMarker": true,
+            "markerKind": "control-finish",
+            "fingerprint": "f4203f50",
+            "referenceUrl": "https://www.fia.com/system/files/decision-document/2025_sakhir_event_-_circuit_map_v4_-_bahrain_2025_0.pdf",
+            "reviewedAt": "2026-12-12",
+            "precision": "visual-reference",
+            "notes": "Created from user-provided 2027 Bahrain widget preview. Control/finish line aligned visually with 2025 FIA circuit map. Not a survey-grade timing-line position. For revised official map/layout, replace artwork and update its fingerprint."
+          }
         },
         {
           "id": "bahrain-gp-layout-2025",
@@ -566,7 +574,23 @@
         "driver": "Pedro de la Rosa",
         "year": 2005
       },
-      "lapRecordFromSeason": 2004
+      "lapRecordFromSeason": 2005,
+      "lapRecordPolicy": {
+        "layout": "grand-prix",
+        "fromSeason": 2005,
+        "excludeSeasons": [
+          2010
+        ],
+        "excludeRaces": [
+          "2020:16"
+        ],
+        "excludeRaceNames": [
+          "Sakhir Grand Prix"
+        ],
+        "minLapRatio": 0.85,
+        "notes": "Do not mix the 2020 Sakhir GP outer layout (55.404, Russell), 2010 Endurance layout, or 2004 original layout with Bahrain 5.412 km GP configuration. Official GP record: Pedro de la Rosa, 1:31.447 (2005).",
+        "source": "https://www.formula1.com/en/racing/2027/bahrain"
+      }
     },
     "losail": {
       "layouts": [
@@ -686,7 +710,11 @@
         "driver": "Kevin Magnussen",
         "year": 2024
       },
-      "lapRecordFromSeason": 2021
+      "lapRecordFromSeason": 2021,
+      "lapRecordPolicy": {
+        "fromSeason": 2021,
+        "notes": "API comparisons are restricted to the present Grand Prix layout; historical circuit IDs may span different configurations."
+      }
     },
     "jeddah": {
       "layouts": [
@@ -764,7 +792,11 @@
           },
           "map": "albert_park"
         }
-      ]
+      ],
+      "lapRecordPolicy": {
+        "fromSeason": 2022,
+        "notes": "API comparisons are restricted to the present Grand Prix layout; historical circuit IDs may span different configurations."
+      }
     },
     "suzuka": {
       "layouts": [
@@ -1386,7 +1418,11 @@
           },
           "map": "marina_bay"
         }
-      ]
+      ],
+      "lapRecordPolicy": {
+        "fromSeason": 2023,
+        "notes": "API comparisons are restricted to the present Grand Prix layout; historical circuit IDs may span different configurations."
+      }
     },
     "americas": {
       "layouts": [
@@ -1626,7 +1662,11 @@
           },
           "map": "catalunya"
         }
-      ]
+      ],
+      "lapRecordPolicy": {
+        "fromSeason": 2023,
+        "notes": "API comparisons are restricted to the present Grand Prix layout; historical circuit IDs may span different configurations."
+      }
     },
     "zandvoort": {
       "layouts": [
@@ -1693,6 +1733,8 @@
     "lapRecord": "Jolpica race-fastest-laps by circuit; compare only eligible layout years, use lapRecordFallback when history incomplete",
     "marker": "remote, artwork-fingerprint-verified only",
     "timezone": "All override timestamps MUST contain Z or explicit UTC offset",
-    "scheduleOverrideReference": "https://www.formula1.com/en/racing/2027/bahrain (confirmed session start times displayed in UTC)"
+    "scheduleOverrideReference": "https://www.formula1.com/en/racing/2027/bahrain (confirmed session start times displayed in UTC)",
+    "markerMode": "versioned-reviewed-artwork",
+    "artworkRule": "Only display reviewed GitHub PNG art if exact 8-char FNV fingerprint and layoutId match; otherwise show plain circuit outline."
   }
 }
